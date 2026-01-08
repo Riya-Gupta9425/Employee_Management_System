@@ -3,10 +3,10 @@ import Login from "./components/Auth/Login";
 import AdminDashboard from "./components/Dashboard/AdminDashboard";
 import EmployeeDashboard from "./components/Dashboard/EmployeeDashboard";
 import TaskListNumbers from "./other/TaskListNumbers";
-import { setLocalStorage,getLocalStorage} from "./utils/localStorage.jsx";
+import {setLocalStorage,getLocalStorage} from "./utils/localStorage.jsx";
 import { useState } from "react";
 import { AuthContext } from "./context/AuthProvider.jsx";
-import { useContext } from "react";
+import { useContext } from "react"
 
 
 function App(){

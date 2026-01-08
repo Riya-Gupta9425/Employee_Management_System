@@ -51,7 +51,7 @@ function CreateTask() {
  
   };
   return (
-   <div className="w-full mt-10  bg-gray-700">
+   <div className="w-full mt-10 bg-gray-700">
         <form onSubmit={(e)=>{
           submitHandler(e)
         }} 
